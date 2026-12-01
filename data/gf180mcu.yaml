@@ -1,0 +1,7 @@
+DESIGN_NAME: siphash
+PDK: gf180mcuD
+VERILOG_FILES:
+  - dir::../src/rtl/siphash.v
+  - dir::../src/rtl/siphash_core.v
+CLOCK_PORT: clk
+CLOCK_PERIOD: 100 # ns (10 MHz)
